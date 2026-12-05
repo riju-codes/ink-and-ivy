@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="js/main.js" defer></script>
+  <script src="js/about.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,12 +24,23 @@
     </nav>
     <div class="header-actions"><a class="text-link" href="wishlist.html">Wishlist ♡</a><a class="bag-link" href="cart.html">Bag <span class="bag-count" id="bag-count">0</span></a></div>
   </div></header>
-  <main id="main-content" class="section-wrap" style="min-height:55vh">
-    <p class="eyebrow">OUR STORY</p>
-    <h1 style="font-family:var(--serif);font-size:clamp(48px,7vw,76px);font-weight:500;color:var(--forest);line-height:1.05;margin:0 0 18px">A bookshop with a point of view</h1>
-    <p style="max-width:560px;color:var(--muted)">The story and values of Ink & Ivy will be developed here.</p>
-    <p style="margin-top:35px"><a class="button button-dark" href="index.html">Return to homepage ↗</a></p>
-    <p class="catalogue-note">This page is a starter placeholder. It is assigned for development as part of the group project.</p>
-  </main>
+  <main id="main-content" class="section-wrap">
+  <p class="eyebrow">OUR STORY</p>
+  <h1 class="page-title">A bookshop built on good stories</h1>
+  <p class="page-intro">Select a chapter to read more about how Ink &amp; Ivy began.</p>
+
+  <section class="story" aria-labelledby="story-heading">
+    <h2 id="story-heading">Chapter by chapter</h2>
+
+    <button class="button button-dark reveal-toggle" type="button" aria-expanded="false" aria-controls="ch1">Chapter 1: The first shelf</button>
+    <div id="ch1" class="reveal-panel"><p>Write two or three sentences in your own words about how the shop started.</p></div>
+
+    <button class="button button-dark reveal-toggle" type="button" aria-expanded="false" aria-controls="ch2">Chapter 2: Finding our readers</button>
+    <div id="ch2" class="reveal-panel"><p>Write about the customers and the kinds of books you stock.</p></div>
+
+    <button class="button button-dark reveal-toggle" type="button" aria-expanded="false" aria-controls="ch3">Chapter 3: Today</button>
+    <div id="ch3" class="reveal-panel"><p>Write about where the shop is now and what comes next.</p></div>
+  </section>
+</main>
   <footer class="site-footer"><div class="footer-bottom"><span>© <span id="current-year"></span> Ink & Ivy. A student website project.</span><span>Made for the love of reading.</span></div></footer>
 </body></html>
