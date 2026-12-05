@@ -170,3 +170,38 @@ h2 { margin: 0; color: var(--forest); font-size: clamp(38px, 4vw, 52px); line-he
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* ===== Contact page ===== */
+
+/* Page headings */
+.page-title { margin: 0 0 18px; color: var(--forest); font-family: var(--serif); font-size: clamp(48px, 7vw, 76px); font-weight: 500; line-height: 1.05; }
+.page-intro { max-width: 560px; margin-bottom: 32px; color: #5f5e56; }
+
+/* Form card */
+.form-card { max-width: 640px; padding: 32px; background: rgba(251, 249, 244, .94); border: 1px solid var(--line); }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 6px; color: var(--forest); font-size: 14px; font-weight: 700; }
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%; padding: 12px; border: 1px solid #8c9884; background: #fff;
+  color: var(--ink); font: inherit; font-size: 16px;
+  transition: border-color .2s, box-shadow .2s;
+}
+.form-group input:focus-visible,
+.form-group textarea:focus-visible,
+.form-group select:focus-visible { outline: 3px solid #9a7c4b; outline-offset: 3px; }
+
+/* Validation states */
+.form-group input[aria-invalid="true"],
+.form-group textarea[aria-invalid="true"] { border-color: #a12622; box-shadow: 0 0 0 1px #a12622; }
+.error { min-height: 20px; margin: 4px 0 0; color: #a12622; font-size: 14px; }
+.required-mark { color: #a12622; }
+#message-count { margin: 6px 0 0; color: #5f5e56; font-size: 13px; }
+.form-status { margin-top: 16px; padding: 12px; background: var(--sage-light); color: var(--forest); }
+.form-status:empty { display: none; }
+
+/* Saved enquiries */
+.entries-section { margin-top: 48px; }
+#entries { padding-left: 20px; }
+#entries li { padding: 10px 0; border-bottom: 1px solid var(--line); }
