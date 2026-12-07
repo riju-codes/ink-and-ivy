@@ -13,6 +13,7 @@
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="js/books.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/home.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -31,14 +32,14 @@
       </button>
 
       <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
-        <a class="active" href="index.html">Home</a>
+        <a class="active" href="index.html" aria-current="page">Home</a>
         <a href="shop.html">Books</a>
         <a href="about.html">Our Story</a>
         <a href="contact.html">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <a class="text-link" href="wishlist.html">Wishlist <span aria-label="saved items">♡</span></a>
+        <a class="text-link" href="wishlist.html">Wishlist <span aria-hidden="true">♡</span></a>
         <a class="bag-link" href="cart.html">Bag <span class="bag-count" id="bag-count">0</span></a>
       </div>
     </div>
@@ -57,7 +58,7 @@
         <div class="hero-note"><span class="note-line"></span><span>Independent in spirit. Bound by stories.</span></div>
       </div>
 
-      <div class="hero-art" aria-label="An illustrated stack of books and a leafy branch">
+      <div class="hero-art" role="img" aria-label="An illustrated stack of books and a leafy branch">
         <div class="art-stamp">THE<br>GOOD<br>READ<br>EDIT</div>
         <div class="leaf leaf-one"></div><div class="leaf leaf-two"></div><div class="leaf leaf-three"></div>
         <div class="book book-back"><span>THE ART OF<br>SLOW LIVING</span><small>FIELD NOTES</small></div>
@@ -93,6 +94,16 @@
         <p class="loading-message">Gathering a few good stories…</p>
       </div>
       <p class="catalogue-note">A small preview of our collection. More stories are waiting in the shop.</p>
+    </section>
+
+    <section class="categories section-wrap" aria-labelledby="categories-heading">
+      <p class="eyebrow">WANDER THE SHELVES</p>
+      <h2 id="categories-heading">Browse by <em>mood.</em></h2>
+      <ul class="category-grid">
+        <li><a class="category-card" href="shop.html?category=fiction"><span class="category-name">Fiction</span><span class="category-note">Stories to get lost in</span></a></li>
+        <li><a class="category-card" href="shop.html?category=non-fiction"><span class="category-name">Non-fiction</span><span class="category-note">Ideas worth slowing down for</span></a></li>
+        <li><a class="category-card" href="shop.html?category=classics"><span class="category-name">Classics</span><span class="category-note">Old friends, always in season</span></a></li>
+      </ul>
     </section>
 
     <section class="quote-section">
