@@ -53,8 +53,8 @@ Ink-and-Ivy/
 4. Google Fonts and the jQuery CDN require an internet connection. The homepage layout and book-cover illustrations are created locally with CSS.
 
 ## Shared localStorage format
-- `cart`: an array of `{ id, qty }` objects
-- `wishlist`: an array of book ID strings
+- `inkIvyCart`: an array of `{ id, qty }` objects
+- `inkIvywishlist`: an array of book ID strings
 
 All pages should read and write these keys through the shared helper functions, so the bag count and wishlist stay consistent across the site.
 
