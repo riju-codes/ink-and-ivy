@@ -77,13 +77,6 @@ document.addEventListener("DOMContentLoaded", () => {
     this.reset();
   });
 
-  // Update the bag count if a later group member has saved cart data.
-  try {
-    const cart = JSON.parse(localStorage.getItem("inkIvyCart") || "[]");
-    const count = cart.reduce((total, item) => total + Number(item.quantity || 1), 0);
-    const badge = document.getElementById("bag-count");
-    if (badge) badge.textContent = count;
-  } catch (error) {
-    console.warn("The saved cart could not be read.", error);
-  }
+  // Update the bag count from saved cart data.
+  if (typeof updateBagCount === "function") updateBagCount();
 });

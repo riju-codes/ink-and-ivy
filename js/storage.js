@@ -48,3 +48,65 @@ function saveEnquiry(entry) {
   list.push(entry);
   return saveStoredData(STORAGE_KEYS.enquiries, list);
 }
+
+// ---- Cart helpers: cart is an array of { id, qty } ----
+function addToCart(id, qty = 1) {
+  const cart = getCart();
+  const key = String(id);
+  const line = cart.find(item => String(item.id) === key);
+  if (line) line.qty += qty;
+  else cart.push({ id: key, qty });
+  saveCart(cart);
+  updateBagCount();
+}
+
+function updateCartQty(id, qty) {
+  let cart = getCart();
+  const key = String(id);
+  if (qty <= 0) cart = cart.filter(item => String(item.id) !== key);
+  else cart.forEach(item => { if (String(item.id) === key) item.qty = qty; });
+  saveCart(cart);
+  updateBagCount();
+}
+
+function removeFromCart(id) { updateCartQty(id, 0); }
+
+function getCartCount() {
+  return getCart().reduce((total, item) => total + Number(item.qty || 1), 0);
+}
+
+function getCartTotal() {
+  if (typeof books === "undefined") return 0;
+  return getCart().reduce((total, item) => {
+    const book = books.find(b => String(b.id) === String(item.id));
+    return total + (book ? book.price * item.qty : 0);
+  }, 0);
+}
+
+function updateBagCount() {
+  const badge = document.getElementById("bag-count");
+  if (badge) badge.textContent = getCartCount();
+}
+
+// ---- Wishlist helpers: wishlist is an array of book ID strings ----
+function isInWishlist(id) {
+  return getWishlist().map(String).includes(String(id));
+}
+
+function addToWishlist(id) {
+  const list = getWishlist().map(String);
+  if (!list.includes(String(id))) list.push(String(id));
+  return saveWishlist(list);
+}
+
+function removeFromWishlist(id) {
+  return saveWishlist(getWishlist().map(String).filter(item => item !== String(id)));
+}
+
+function toggleWishlist(id) {
+  if (isInWishlist(id)) { removeFromWishlist(id); return false; }
+  addToWishlist(id);
+  return true;
+}
+
+document.addEventListener("DOMContentLoaded", updateBagCount);
