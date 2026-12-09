@@ -42,6 +42,7 @@ Ink-and-Ivy/
 │   ├── about.js
 │   ├── books.js
 │   ├── checkout.js
+│   ├── cart.js
 │   ├── contact.js
 │   ├── main.js
 │   ├── storage.js
