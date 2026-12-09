@@ -23,6 +23,7 @@ Ink & Ivy is a premium independent bookstore website created for the Client-Side
 
 All members participate in integration, accessibility checks, testing and documentation.
 
+
 ## Project structure
 ```text
 Ink-and-Ivy/
@@ -34,15 +35,20 @@ Ink-and-Ivy/
 ├── checkout.html
 ├── about.html
 ├── contact.html
+├── demo.html
 ├── css/
 │   └── style.css
 ├── js/
+│   ├── about.js
 │   ├── books.js
+│   ├── checkout.js
+│   ├── contact.js
 │   ├── main.js
-│   └── storage.js
+│   ├── storage.js
+│   └── wishlist.js
 ├── images/
-│   ├── favicon.svg
-│   └── books/
+│   ├── bg-paper.jpg
+│   └── favicon.svg
 └── README.md
 ```
 
