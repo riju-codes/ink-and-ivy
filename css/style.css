@@ -225,3 +225,16 @@ h2 { margin: 0; color: var(--forest); font-size: clamp(38px, 4vw, 52px); line-he
 }
 .wishlist-item { background: rgba(255, 255, 255, 0.5); }
 .wishlist-item > div:first-child { min-height: 140px; border: 1px solid rgba(0, 0, 0, 0.12); }
+
+.checkout-layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; margin-top: 28px; }
+.field { margin-bottom: 18px; display: flex; flex-direction: column; gap: 6px; }
+.field input, .field select { padding: 12px; border: 1px solid var(--line); background: #fff; font-size: 14px; }
+.field input.invalid, .field select.invalid { border-color: #a33; }
+.field-error { color: #a33; font-size: 12px; min-height: 16px; }
+.field-check { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.field-check .field-error { flex-basis: 100%; }
+.error-summary { border: 1px solid #a33; background: #fbeeee; padding: 14px 18px; margin-bottom: 20px; }
+.order-summary { background: var(--sage-light); padding: 24px; align-self: start; }
+.order-summary ul { padding-left: 18px; }
+.confirmation { padding: 30px; background: var(--sage-light); max-width: 620px; }
+@media (max-width: 800px) { .checkout-layout { grid-template-columns: 1fr; } }
