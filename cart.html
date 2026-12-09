@@ -10,7 +10,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/books.js" defer></script>
+  <script src="js/storage.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -26,9 +29,14 @@
   <main id="main-content" class="section-wrap" style="min-height:55vh">
     <p class="eyebrow">SHOPPING BAG</p>
     <h1 style="font-family:var(--serif);font-size:clamp(48px,7vw,76px);font-weight:500;color:var(--forest);line-height:1.05;margin:0 0 18px">Your book bag</h1>
-    <p style="max-width:560px;color:var(--muted)">Cart items, quantities and totals will be developed here.</p>
-    <p style="margin-top:35px"><a class="button button-dark" href="index.html">Return to homepage ↗</a></p>
-    <p class="catalogue-note">This page is a starter placeholder. It is assigned for development as part of the group project.</p>
+    <div id="cart-list" aria-live="polite"></div>
+    <p id="cart-empty" hidden>Your bag is empty. <a href="shop.html">Browse the books</a>.</p>
+    <section id="cart-summary" hidden>
+      <p>Total: <strong id="cart-total">£0.00</strong></p>
+      <a class="button button-dark" href="checkout.html">Proceed to checkout ↗</a>
+      <button class="button" id="clear-bag" type="button">Empty bag</button>
+    </section>
   </main>
+
   <footer class="site-footer"><div class="footer-bottom"><span>© <span id="current-year"></span> Ink & Ivy. A student website project.</span><span>Made for the love of reading.</span></div></footer>
 </body></html>
