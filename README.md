@@ -19,7 +19,7 @@ Ink & Ivy is a premium independent bookstore website created for the Client-Side
 |---|---|
 | Shiwani Basnet | Homepage, navigation, shared visual design and the shopping bag page |
 | Riju | About and Contact pages, wishlist, localStorage helpers, checkout and form validation |
-| Dipesh (surname to be confirmed) | Book catalogue, book details, search, category filtering and jQuery interactions |
+| Dipesh  | Book catalogue, book details, search, category filtering and jQuery interactions |
 
 All members participate in integration, accessibility checks, testing and documentation.
 
@@ -58,11 +58,16 @@ Ink-and-Ivy/
 3. Open `index.html` in a browser, or use the VS Code Live Server extension.
 4. Google Fonts and the jQuery CDN require an internet connection. The homepage layout and book-cover illustrations are created locally with CSS.
 
-## Shared localStorage format
-- `inkIvyCart`: an array of `{ id, qty }` objects
-- `inkIvywishlist`: an array of book ID strings
+## Client-side storage (localStorage)
+All shared storage helpers live in `js/storage.js`.
 
-All pages should read and write these keys through the shared helper functions, so the bag count and wishlist stay consistent across the site.
+| Key | Contents |
+|---|---|
+| `inkIvyCart` | Array of `{ id, qty }` items in the shopping bag |
+| `inkIvyWishlist` | Array of book IDs saved to the wishlist |
+| `inkIvyOrders` | Array of orders placed through checkout (id, date, customer, delivery, items, total) |
+
+Helpers include `addToCart`, `updateCartQty`, `removeFromCart`, `getCartCount`, `getCartTotal`, `addToWishlist`, `removeFromWishlist`, `toggleWishlist`, `isInWishlist` and `updateBagCount`.
 
 ## GitHub collaboration
 Each member works on a branch named after them, commits their own changes, pushes regularly and opens a pull request for review. Nobody shares an account or commits under another person's identity, so the commit history shows each person's own contribution.
@@ -74,14 +79,24 @@ Examples:
 - `riju/checkout-validation`
 - `dipesh/book-catalogue`
 
-## Current status
-- Homepage, shared stylesheet and sample book data: in place. Homepage polish is awaiting review.
+## Current status.
 - About page with click-to-reveal chapters: done.
 - Contact form with validation and saved enquiries: done.
 - localStorage helper functions: done.
-- Shop, book details, wishlist, cart and checkout pages: in progress. Some are still starter placeholders.
+- Homepage, shared stylesheet and sample book data: complete.
+- Wishlist page (`wishlist.html`, `js/wishlist.js`): complete. Saved books are read from localStorage, with Add to bag and Remove buttons and an empty state.
+- Checkout (`checkout.html`, `js/checkout.js`): complete. Includes jQuery validation with inline errors, an accessible error summary, an order summary from the bag, order confirmation and saved orders.
+
 
 The newsletter form is a client-side demonstration only; it does not send emails.
 
 ## Academic integrity and acknowledgement
 The group must understand, test, adapt and document all code before submission. Any AI assistance, external libraries, tutorials, fonts or assets used are acknowledged in accordance with the university's rules. Features are not claimed as complete until they have been implemented and tested.
+
+## Repository
+https://github.com/riju-codes/ink-and-ivy
+
+## Acknowledgements
+- Fonts: Google Fonts (Cormorant Garamond, Lato). Library: jQuery 3.7.1 (CDN).
+- Background image: Safwan Thottoli on Unsplash.
+- AI assistance: ["AI assistance was used to help plan and debug the wishlist and checkout code. All code was tested and understood by the author."]
