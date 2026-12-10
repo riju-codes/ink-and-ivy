@@ -1,7 +1,10 @@
-// Starter catalogue data. Member 2 can expand this for the Shop page.
 const books = [
-  { id: 1, title: "The Secret Garden", author: "Frances Hodgson Burnett", category: "classics", label: "A timeless classic", price: 9.99, cover: "#49634f", text: "#f7f0df" },
-  { id: 2, title: "Small Things Like These", author: "Claire Keegan", category: "fiction", label: "Quietly powerful", price: 8.99, cover: "#b56f50", text: "#fff5e7" },
-  { id: 3, title: "The Art of Stillness", author: "Pico Iyer", category: "non-fiction", label: "A moment to pause", price: 12.50, cover: "#d6c9a8", text: "#3c4638" },
-  { id: 4, title: "Pride and Prejudice", author: "Jane Austen", category: "classics", label: "Reader favourite", price: 10.99, cover: "#7c8a78", text: "#fff8e9" }
+  { id: 1, title: "The Secret Garden", author: "Frances Hodgson Burnett", category: "classics", label: "A timeless classic", price: 9.99, cover: "#49634f", text: "#f7f0df", description: "A lonely girl sent to live at her uncle's house discovers a locked, neglected garden and slowly brings it back to life." },
+  { id: 2, title: "Small Things Like These", author: "Claire Keegan", category: "fiction", label: "Quietly powerful", price: 8.99, cover: "#b56f50", text: "#fff5e7", description: "A short, quiet novel about a coal merchant in an Irish town who faces a hard moral choice in the weeks before Christmas." },
+  { id: 3, title: "The Art of Stillness", author: "Pico Iyer", category: "non-fiction", label: "A moment to pause", price: 12.50, cover: "#d6c9a8", text: "#3c4638", description: "A thoughtful essay on why slowing down and sitting still can matter in a busy, connected world." },
+  { id: 4, title: "Pride and Prejudice", author: "Jane Austen", category: "classics", label: "Reader favourite", price: 10.99, cover: "#7c8a78", text: "#fff8e9", description: "Elizabeth Bennet and Mr Darcy misjudge each other in a witty story about manners, class and marriage." },
+  { id: 5, title: "Persuasion", author: "Jane Austen", category: "classics", label: "A second chance", price: 9.49, cover: "#8a5a44", text: "#fff3e0", description: "Anne Elliot meets again the man she was once persuaded to refuse, in Austen's gentlest and last completed novel." },
+  { id: 6, title: "Normal People", author: "Sally Rooney", category: "fiction", label: "Modern and honest", price: 9.99, cover: "#3f5a63", text: "#eef4f2", description: "Two young people from the same small town drift together and apart through school and university." },
+  { id: 7, title: "Klara and the Sun", author: "Kazuo Ishiguro", category: "fiction", label: "Thought-provoking", price: 11.99, cover: "#c9a24a", text: "#2f2a1c", description: "An artificial friend watches the world from a shop window and then from a family home, learning what it means to care." },
+  { id: 8, title: "Braiding Sweetgrass", author: "Robin Wall Kimmerer", category: "non-fiction", label: "Nature and wisdom", price: 13.99, cover: "#5b7a52", text: "#f6f1df", description: "A botanist and member of the Potawatomi Nation weaves science and Indigenous teachings into essays about the living world." }
 ];
